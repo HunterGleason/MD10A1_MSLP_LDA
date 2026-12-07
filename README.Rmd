@@ -13,7 +13,7 @@ knitr::opts_chunk$set(
   comment = "#>",
   fig.path = "README-"
 )
-prediction_results <- read.csv("~/Dropbox/Work/MOF/Arch/MD10A1_MSLP_LDA/Data/prediction_results.txt")
+prediction_results <- read.csv("C:/Users/HGLEASON/Projects/MD10A1_MSLP_LDA/Data/prediction_results.txt")
 ```
 
 <!-- Add a project state badge

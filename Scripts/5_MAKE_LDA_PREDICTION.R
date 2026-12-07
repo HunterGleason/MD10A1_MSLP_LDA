@@ -11,6 +11,9 @@ CheckInstallPackages <- function(pkgs) {
   })
 }
 
+library(terra)
+library(data.table)
+library(MASS)
 
 ####Compute mean fall sea level pressure from annual output of DL_Fall_ERA5_MSLP_annual.py####
 #Read in annual ERA5 monthly mean MSLP GRIB file
